@@ -88,7 +88,7 @@ const I18N = {
     "result.quoteLabel": "{name} 한마디",
 
     "link.shop": "ITCOLOR SHOP",
-    "link.education": "2027년 1월개강!<br><span style='font-size:11px; letter-spacing:-0.5px; white-space:nowrap;'>K-퍼스널컬러자격증 과정</span>",
+    "link.education": "2027년 1월개강!<br><span style='font-size:12px; letter-spacing:-0.5px; white-space:nowrap;'>K-퍼스널컬러자격증 과정</span>",
     "link.personalColor": "퍼스널컬러<br>진단 테스트",
     "link.littly": "ITCOLOR 리틀리",
 
