@@ -88,8 +88,8 @@ const I18N = {
     "result.quoteLabel": "{name} 한마디",
 
     "link.shop": "ITCOLOR SHOP",
-    "link.education": "퍼스널컬러<br>교육문의하기",
-    "link.personalColor": "퍼스널컬러<br>진단 테스트",
+    "link.education": "2027년 1월개강!<br>교육문의하기",
+    "link.personalColor": "퍼스널컬러<br>K-퍼스널컬러자격증 과정",
     "link.littly": "ITCOLOR 리틀리",
 
     "talisman.title": "나만의 배경화면",
@@ -182,7 +182,7 @@ const I18N = {
 
     "link.shop": "ITCOLOR SHOP",
     "link.education": "Personal Color<br>Training Inquiry",
-    "link.personalColor": "Personal Color<br>Diagnosis Test",
+    "link.personalColor": "Starting January 2027!<br>K-Personal Color Certification Course",
     "link.littly": "ITCOLOR Littly",
     "talisman.title": "My Wallpaper",
     "talisman.save": "Save Image",
@@ -273,7 +273,7 @@ const I18N = {
 
     "link.shop": "ITCOLOR SHOP",
     "link.education": "パーソナルカラー<br>研修のお問い合わせ",
-    "link.personalColor": "パーソナルカラー<br>診断テスト",
+    "link.personalColor": "2027年1月開講！<br>K-パーソナルカラー資格取得講座",
     "link.littly": "ITCOLOR Littly",
     "talisman.title": "私だけの壁紙",
     "talisman.save": "画像を保存",
@@ -364,7 +364,7 @@ const I18N = {
 
     "link.shop": "ITCOLOR SHOP",
     "link.education": "个人色彩培训<br>咨询",
-    "link.personalColor": "个人色彩<br>诊断测试",
+    "link.personalColor": "2027年1月开课！<br>K-个人色彩认证课程",
     "link.littly": "ITCOLOR Littly",
     "talisman.title": "我的专属壁纸",
     "talisman.save": "保存图片",
