@@ -1101,6 +1101,15 @@ body {
     background-color .2s ease;
 }
 
+@media (hover: hover) and (pointer: fine) {
+  .talisman-link-btn:hover {
+    background: rgba(0, 0, 0, 0.72);
+    border-color: rgba(0, 0, 0, 0.85);
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.18);
+  }
+}
+
 .talisman-link-btn:active{
   transform:scale(.97);
 }
