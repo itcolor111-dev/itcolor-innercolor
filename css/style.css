@@ -1101,15 +1101,6 @@ body {
     background-color .2s ease;
 }
 
-@media (hover: hover) and (pointer: fine) {
-  .talisman-link-btn:hover {
-    background: rgba(0, 0, 0, 0.72);
-    border-color: rgba(0, 0, 0, 0.85);
-    transform: translateY(-2px);
-    box-shadow: 0 6px 14px rgba(0, 0, 0, 0.18);
-  }
-}
-
 .talisman-link-btn:active{
   transform:scale(.97);
 }
@@ -3914,4 +3905,25 @@ html[lang="zh"] #screen-result .result-color-text span{
 /* 이름풀이 카드 자체 위 여백도 축소 */
 #screen-result .talisman-name-story{
   margin-top:6px !important;
+}
+
+
+/* ==================================================
+   결과 링크 버튼 hover
+   ================================================== */
+
+.talisman-link-btn {
+  cursor: pointer;
+  transition:
+    background-color .2s ease,
+    border-color .2s ease,
+    transform .15s ease,
+    box-shadow .2s ease;
+}
+
+.talisman-link-btn:hover {
+  background: rgba(0, 0, 0, 0.78) !important;
+  border-color: rgba(0, 0, 0, 0.9) !important;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.22);
 }
